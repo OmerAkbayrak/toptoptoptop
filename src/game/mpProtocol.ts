@@ -8,7 +8,7 @@ import {
   PlayerRole,
   TeamId,
   TimeOfDay,
-} from './types';
+} from './types.ts';
 
 export interface MpSlotInfo {
   slotId: string;
