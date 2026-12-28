@@ -1,0 +1,6 @@
+{
+  "name": "Saha Pro",
+  "description": "3. şahıs ve 1. şahıs yakın kamera bakış açısına sahip, gerçekçi fizik motorlu, detaylı animasyonlu ve mobil uyumlu 3D futbol oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
